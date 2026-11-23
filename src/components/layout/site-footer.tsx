@@ -97,7 +97,19 @@ export function SiteFooter() {
       </Container>
 
       <Container className="flex flex-col items-start gap-4 border-t border-line py-7 text-left text-[12px] text-faint md:flex-row md:items-center md:justify-between md:gap-2 md:py-6 md:text-body-sm">
-        <span>{siteCopyright()}</span>
+        <span>
+          {siteCopyright()} · Website by{" "}
+          {/* Le lien de crédit vers l'agence qui a conçu le site (décision
+              du 23/11/2026). Sans `nofollow` : c'est un vrai lien, voulu. */}
+          <a
+            href="https://synode-agency.com/"
+            target="_blank"
+            rel="noopener"
+            className="underline-offset-2 hover:text-ink hover:underline"
+          >
+            Synode agency
+          </a>
+        </span>
         {LEGAL_LINKS.length > 0 ? (
           <div className="grid w-full grid-cols-3 justify-between md:flex md:w-auto md:gap-8">
             {LEGAL_LINKS.map((link) => (
