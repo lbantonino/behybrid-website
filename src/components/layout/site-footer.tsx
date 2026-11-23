@@ -107,7 +107,7 @@ export function SiteFooter() {
             rel="noopener"
             className="underline-offset-2 hover:text-ink hover:underline"
           >
-            Synode agency
+            Synode
           </a>
         </span>
         {LEGAL_LINKS.length > 0 ? (
