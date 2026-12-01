@@ -61,11 +61,15 @@ export const CLUB = {
    */
   publisher: "Gianluca Lo Bianco",
 
-  /** Adresse de contact officielle, donnée par Antonino le 02/09. */
-  contactEmail: "gianluca.behybrid@gmail.com",
+  /**
+   * Adresse de contact officielle. Depuis le 01/12/2026 (décision
+   * d'Antonino), la même que `CLUB_EMAIL` de site.ts, affichée sur /contact
+   * et qui reçoit le formulaire : une seule adresse surveillée.
+   */
+  contactEmail: "gianlucalobianco03@gmail.com",
 
   /** Adresse à laquelle exercer ses droits sur les données personnelles. */
-  privacyEmail: "gianluca.behybrid@gmail.com",
+  privacyEmail: "gianlucalobianco03@gmail.com",
 
   /** Ville de rattachement, pour la clause de juridiction. */
   city: "Bruxelles",
