@@ -6,12 +6,12 @@ import {
   LegalList,
   LegalSection,
 } from "@/components/legal/legal-doc";
-import { CLUB, HOST } from "@/lib/legal";
+import { CLUB, DEVELOPER, HOST } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Legal Notice — BEHYBRID Run Club Brussels",
   description:
-    "Who publishes and hosts the BEHYBRID Run Club Brussels website.",
+    "Who publishes, develops and hosts the BEHYBRID Run Club Brussels website.",
 };
 
 /*
@@ -108,6 +108,28 @@ export default function Page() {
             />
           </LegalSection>
 
+          <LegalSection level={3} title="Développement du site">
+            <p>
+              Ce site a été développé par {DEVELOPER.people} de{" "}
+              {DEVELOPER.name}, agence de développement logiciel &amp; IA à
+              Bruxelles.
+            </p>
+            <LegalFacts
+              rows={[
+                { label: "Agence", value: DEVELOPER.name },
+                { label: "Développé par", value: DEVELOPER.people },
+                {
+                  label: "Site",
+                  value: (
+                    <LegalLink href={DEVELOPER.website} external>
+                      synode-agency.com
+                    </LegalLink>
+                  ),
+                },
+              ]}
+            />
+          </LegalSection>
+
           <LegalSection level={3} title="Propriété intellectuelle">
             <p>
               Le nom BEHYBRID, le logo, les textes, la mise en page et les
@@ -196,6 +218,27 @@ export default function Page() {
           content.
         </p>
         <LegalFacts rows={host} />
+      </LegalSection>
+
+      <LegalSection title="Website development">
+        <p>
+          This website was developed by {DEVELOPER.peopleEn} of{" "}
+          {DEVELOPER.name}, a software development &amp; AI agency in Brussels.
+        </p>
+        <LegalFacts
+          rows={[
+            { label: "Agency", value: DEVELOPER.name },
+            { label: "Developed by", value: DEVELOPER.peopleEn },
+            {
+              label: "Website",
+              value: (
+                <LegalLink href={DEVELOPER.website} external>
+                  synode-agency.com
+                </LegalLink>
+              ),
+            },
+          ]}
+        />
       </LegalSection>
 
       <LegalSection title="Intellectual property">

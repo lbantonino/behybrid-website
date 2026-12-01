@@ -80,6 +80,18 @@ export const CLUB = {
  * ce qui n'est pas la même chose qu'héberger une application Next.js avec des
  * routes serveur, laquelle exige un environnement qui exécute Node.js.
  */
+/**
+ * Agence qui a développé le site. Nom complet « Synode Agency » (décision
+ * d'Antonino du 01/12/2026) : le même crédit revient sur plusieurs sites
+ * pour la visibilité de l'agence sur Google. Repris dans le pied de page.
+ */
+export const DEVELOPER = {
+  name: "Synode Agency",
+  people: "Antonino et Killian",
+  peopleEn: "Antonino and Killian",
+  website: "https://synode-agency.com/",
+} as const;
+
 export const HOST = {
   name: "Vercel Inc.",
   address: "340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis",
