@@ -110,14 +110,12 @@ export default function Page() {
 
           <LegalSection level={3} title="Développement du site">
             <p>
-              Ce site a été développé par {DEVELOPER.people} de{" "}
-              {DEVELOPER.name}, agence de développement logiciel &amp; IA à
-              Bruxelles.
+              Ce site a été développé par {DEVELOPER.name}, agence de
+              développement logiciel &amp; IA à Bruxelles.
             </p>
             <LegalFacts
               rows={[
                 { label: "Agence", value: DEVELOPER.name },
-                { label: "Développé par", value: DEVELOPER.people },
                 {
                   label: "Site",
                   value: (
@@ -222,13 +220,12 @@ export default function Page() {
 
       <LegalSection title="Website development">
         <p>
-          This website was developed by {DEVELOPER.peopleEn} of{" "}
-          {DEVELOPER.name}, a software development &amp; AI agency in Brussels.
+          This website was developed by {DEVELOPER.name}, a software
+          development &amp; AI agency in Brussels.
         </p>
         <LegalFacts
           rows={[
             { label: "Agency", value: DEVELOPER.name },
-            { label: "Developed by", value: DEVELOPER.peopleEn },
             {
               label: "Website",
               value: (

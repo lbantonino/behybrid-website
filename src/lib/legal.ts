@@ -87,12 +87,11 @@ export const CLUB = {
 /**
  * Agence qui a développé le site. Nom complet « Synode Agency » (décision
  * d'Antonino du 01/12/2026) : le même crédit revient sur plusieurs sites
- * pour la visibilité de l'agence sur Google. Repris dans le pied de page.
+ * pour la visibilité de l'agence sur Google. Depuis le 04/12/2026, le
+ * crédit nomme l'agence seule, sans prénoms. Repris dans le pied de page.
  */
 export const DEVELOPER = {
   name: "Synode Agency",
-  people: "Antonino et Killian",
-  peopleEn: "Antonino and Killian",
   website: "https://synode-agency.com/",
 } as const;
 

@@ -98,10 +98,11 @@ export function SiteFooter() {
 
       <Container className="flex flex-col items-start gap-4 border-t border-line py-7 text-left text-[12px] text-faint md:flex-row md:items-center md:justify-between md:gap-2 md:py-6 md:text-body-sm">
         <span>
-          {siteCopyright()} · Developed by Antonino and Killian of{" "}
-          {/* Le lien de crédit vers l'agence qui a conçu le site. Nom complet
-              « Synode Agency » (décision du 01/12/2026) : le même crédit
-              revient sur plusieurs sites pour la visibilité sur Google. Sans
+          {siteCopyright()} · Developed by{" "}
+          {/* Le lien de crédit vers l'agence qui a conçu le site. Crédit
+              « Developed by Synode Agency », sans prénoms (décision du
+              04/12/2026) : le même crédit revient sur plusieurs sites pour la
+              visibilité sur Google. Sans
               `nofollow` : c'est un vrai lien, voulu. */}
           <a
             href="https://synode-agency.com/"
